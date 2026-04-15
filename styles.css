@@ -1,0 +1,16 @@
+.eac {
+    background-color:red;
+    flex: 1;
+}
+
+#container {
+    background-color: black;
+    display:flex;
+    align-items: stretch;
+    width: 500px;
+    height: 500px;
+}
+
+.eac:hover {
+    background-color: black;
+}
