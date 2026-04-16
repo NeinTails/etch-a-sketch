@@ -12,9 +12,13 @@ for (let i = 0; i < 16; i++) {
     
 }
 
+function genRandomColor() {
+    return Math.floor(Math.random() * 256); 
+}
+
 gridContainer.addEventListener("mouseover", (e) => {
     if(e.target.classList.contains("eac")) {
-        e.target.style.backgroundColor = "white";
+        e.target.style.backgroundColor = `rgb(${genRandomColor()}, ${genRandomColor()}, ${genRandomColor()})`;
     }
 })
 
